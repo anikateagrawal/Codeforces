@@ -14,7 +14,7 @@ public class A_Variety_of_Operations {
                 else System.out.println(1);
             }
             else {
-                if (Math.abs(c-d)==1) System.out.println(-1);
+                if (Math.abs(c-d)%2==1) System.out.println(-1);
                 else System.out.println(2);
             }
         }
